@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*.so
+.eggs/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# audio + checkpoints
+*.wav
+!tests/fixtures/*.wav
+*.flac
+*.mp3
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# data
+data/
+runs/
+outputs/
+results/*.csv
+!results/example.csv
+*.log
