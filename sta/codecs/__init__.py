@@ -35,3 +35,4 @@ from . import encodec_wrap  # noqa: E402,F401
 from . import dac_wrap  # noqa: E402,F401
 from . import speechtokenizer_wrap  # noqa: E402,F401
 from . import xcodec_wrap  # noqa: E402,F401
+from . import wavtokenizer_wrap  # noqa: E402,F401
