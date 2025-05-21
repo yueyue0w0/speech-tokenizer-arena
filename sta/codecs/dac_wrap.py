@@ -46,6 +46,7 @@ class DACCodec(BaseCodec):
         self.expected_sample_rate = self.model.sample_rate
         self.n_codebooks = (n_quantizers
                             if n_quantizers else self.model.n_codebooks)
+        # DAC frame rates: 16k->50, 24k->75, 44.1k->86 (computed from compression)
         self.frame_rate_hz = _SR_TO_FRAME_RATE.get(
             self.expected_sample_rate, 50.0)
         self.n_quantizers = n_quantizers
