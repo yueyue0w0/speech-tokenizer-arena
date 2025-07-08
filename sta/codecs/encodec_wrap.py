@@ -61,6 +61,7 @@ class EncodecCodec(BaseCodec):
                 bandwidth=self.bandwidth,
             )
         # codes: (B, n_codebooks, T) — strip the batch dim
+        # audio_codes shape: (n_chunks, B, n_codebooks, T) — single chunk inference
         codes = out.audio_codes[0, 0].cpu().numpy().astype(np.int32)
         return TokenizedAudio(
             codes=codes, sample_rate=clip.sample_rate,
