@@ -16,7 +16,8 @@ def load_audio(path: str | Path, target_sr: int | None = 16000,
         if mono:
             wav = wav.mean(axis=1)
         else:
-            raise ValueError("multi-channel not supported in this loader")
+            raise ValueError("multi-channel not supported in this loader; "
+                             "set mono=True or pre-process upstream")
     if target_sr is not None and sr != target_sr:
         import librosa
         wav = librosa.resample(wav, orig_sr=sr, target_sr=target_sr)
