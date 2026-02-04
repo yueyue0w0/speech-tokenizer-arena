@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0] - 2026-02
+
+### Added
+- Mimi (Kyutai) codec wrapper
+- Downstream probes: ASR-WER and speaker-self-similarity (BYO model)
+- Pareto-plot script (bps vs SI-SDR)
+- Top-level `sta` CLI dispatcher
+
+### Changed
+- Clearer error on multi-channel input
+
 ## [0.2.0] - 2025-03
 
 ### Added
