@@ -137,6 +137,19 @@ tests/              # smoke tests
 
 Pre-1.0. Wrappers for `dac`, `speechtokenizer`, `xcodec`, `wavtokenizer`, and `repcodec` are partially-tested — file an issue if a wrapper breaks for your version of the underlying package.
 
+
+
+## Citation
+
+```bibtex
+@misc{speechtokenizerarena,
+  author = {Lung, Dean},
+  title  = {Speech Tokenizer Arena},
+  year   = {2025},
+  url    = {https://github.com/yueyue0w0/speech-tokenizer-arena}
+}
+```
+
 ## License
 
 MIT.
