@@ -59,7 +59,7 @@ python scripts/leaderboard.py --runs runs/ --out results/leaderboard.csv
 | Codec | Backend | SR | Default bps | Decode? |
 |-------|---------|-----|-----:|:-:|
 | `mulaw` | numpy reference | 16k | 128 kbps | ✅ |
-| `encodec` | HF transformers | 24k | 1.5 �� 24 kbps | ✅ |
+| `encodec` | HF transformers | 24k | 1.5 – 24 kbps | ✅ |
 | `dac` | descript-audio-codec | 16k / 24k / 44k | 0.6 – 24 kbps | ✅ |
 | `speechtokenizer` | speechtokenizer | 16k | ~4 kbps | ✅ |
 | `xcodec` | xcodec | 16k | ~1 kbps | ✅ |
